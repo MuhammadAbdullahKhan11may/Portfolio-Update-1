@@ -1,0 +1,164 @@
+/* BACKGROUND */
+body {
+  background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('christopher-gower-m_HRfLhgABo-unsplash.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* MOBILE BACKGROUND */
+@media (max-width: 768px) {
+  body {
+    background-image: none;
+    background-color: #b8d9f0;
+    background: linear-gradient(
+      160deg,
+      #d6eaf8 0%,
+      #b8d9f0 20%,
+      #c5e1f5 40%,
+      #9ec8e8 60%,
+      #b0d4ee 80%,
+      #cce8f4 100%
+    );
+    background-attachment: fixed;
+  }
+}
+
+/* =========================================
+   PROJECT PAGE GENERAL
+   ========================================= */
+.page-wrap {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  padding: 0 18px 60px;
+}
+
+/* =========================================
+   PROJECT SUBTITLE
+   ========================================= */
+.proj-subtitle {
+  display: inline-block;
+  background: #fff3e8;
+  color: #c45e10;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(233,119,44,0.25);
+}
+
+/* =========================================
+   PROJECT DESCRIPTION BOX
+   ========================================= */
+.proj-desc-box {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.proj-desc {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333;
+  margin: 0;
+}
+
+/* =========================================
+   PROJECT TAGS
+   ========================================= */
+.proj-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.proj-tag {
+  background: rgba(233,119,44,0.1);
+  color: #c45e10;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 5px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(233,119,44,0.3);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.proj-tag:hover {
+  background: rgba(233,119,44,0.2);
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   MOBILE
+   ========================================= */
+@media (max-width: 768px) {
+  .proj-desc { font-size: 15px; }
+}
+
+@media (max-width: 480px) {
+  .proj-tags { gap: 8px; }
+  .proj-tag  { font-size: 11px; padding: 4px 11px; }
+}
+
+/* =========================================
+   PROJECT PREVIEW IMAGE + BUTTON
+   ========================================= */
+.proj-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.proj-preview-img {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(233,119,44,0.2);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.proj-preview-img:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.18);
+}
+
+.proj-view-btn {
+  align-self: flex-start;
+}
+
+@media (max-width: 480px) {
+  .proj-view-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.proj-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.proj-badges .proj-subtitle {
+  margin-bottom: 0;
+}
+
+.proj-wip {
+  background: #eaf4ff;
+  color: #1a6dbf;
+  border: 1px solid rgba(26,109,191,0.25);
+}
+
+#project-2 {
+  margin-top: 20px;
+}
